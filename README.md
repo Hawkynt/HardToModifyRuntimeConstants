@@ -19,6 +19,8 @@
 
 > A C# proof-of-concept for storing constants that are extremely difficult to tamper with.
 
+![HardToModifyRuntimeConstants](docs/hero.svg)
+
 This code provides a technique for defining constants in C# code that are:
 - 🛡️ Protected from runtime tampering via reflection
 - ⚡ Efficiently accessible in runtime code
